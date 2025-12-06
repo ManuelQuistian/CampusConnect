@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Colores Base -->
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Colores Base - Modo Oscuro -->
+    <color name="dark_blue_primary">#1D2B3F</color> <!-- Fondo Oscuro Principal -->
+    <color name="dark_blue_surface">#293F55</color> <!-- Superficie de Tarjetas y Elementos -->
+    <color name="text_secondary">#CCCCCC</color>
+
+    <!-- Colores de Acento -->
+    <color name="accent_teal">#00C4AA</color> <!-- Acento Primario -->
+    <color name="accent_gold">#FF9800</color> <!-- Acento Secundario -->
+    <color name="error_red">#FF5252</color>
+
+</resources>
